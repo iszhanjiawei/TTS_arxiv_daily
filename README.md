@@ -1,4 +1,4 @@
-## Updated on 2026.11.29
+## Updated on 2026.11.30
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,13 +14,22 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-27**|**Quantifying and Bridging the Spoken--Written Vocabulary Gap in Japanese TTS with Large-Scale Ruby-Guided Speech Synthesis**|Hikaru Asano et.al.|[2611.37197](http://arxiv.org/abs/2611.37197)|null|
+|**2026-11-27**|**WaveRVQ: Iterative Residual Vector Quantization in the Waveform Domain for Neural Audio Coding**|Jin Sakuma et.al.|[2611.36921](http://arxiv.org/abs/2611.36921)|null|
+|**2026-11-26**|**Quantum-Inspired Tensor Train Spectral Solver for High-Resolution PDEs with Non-Periodic Boundary Conditions**|Sascha H. Hauck et.al.|[2611.32968](http://arxiv.org/abs/2611.32968)|null|
+|**2026-11-26**|**An evaluation study of consonants in synthetic speech: fricatives stand out**|Sriyugesh Bhyravajjula et.al.|[2611.36516](http://arxiv.org/abs/2611.36516)|null|
+|**2026-11-26**|**Prominence and Boundary Strength Modulation in Speech Synthesis**|Pauline Mas et.al.|[2611.36104](http://arxiv.org/abs/2611.36104)|null|
+|**2026-11-26**|**Codec training with implicit bandwidth extension for high fidelity speech synthesis**|Thomas Merritt et.al.|[2611.36094](http://arxiv.org/abs/2611.36094)|null|
+|**2026-11-26**|**TAPD: TTS-Guided Acoustic Policy Distillation for Paralinguistic Generation in Speech Language Models**|Tianyu Peng et.al.|[2611.36091](http://arxiv.org/abs/2611.36091)|null|
+|**2026-11-26**|**Preserving Pretrained Expert Routing for Paralinguistic-Aware ASR: A System Description for Track 1 of the NVVSpeech Challenge 2026**|Guoqiang Hu et.al.|[2611.35670](http://arxiv.org/abs/2611.35670)|null|
+|**2026-11-26**|**An Eight-Layer Framework for Synthetic ATC Speech Generation: Real-First ASR Adaptation and Operational Information Preservation at KDAB**|Juin Park et.al.|[2611.35366](http://arxiv.org/abs/2611.35366)|null|
 |**2026-11-25**|**An Embedded Ergonomic Posture Monitoring and AI-Assisted Home Learning System on a Raspberry Pi 3B Edge Platform**|Truyen T. Le et.al.|[2611.34669](http://arxiv.org/abs/2611.34669)|null|
 |**2026-11-25**|**TigerTTS: Draft-Guided Multi-Frame Parallel Speech-Token Language Model for Fast and Robust Text-to-Speech**|Dewei Kong et.al.|[2611.34241](http://arxiv.org/abs/2611.34241)|null|
 |**2026-11-25**|**InstructTTS-OPD: On-Policy Distillation for Multi-Objective Instruction-Following TTS**|Haitao Li et.al.|[2611.33937](http://arxiv.org/abs/2611.33937)|null|
 |**2026-11-25**|**Evaluating Cine and Tagged MRI-to-Speech Synthesis with Complementary Metrics and MRI-Free Controls**|Karlo Vrancic et.al.|[2611.33786](http://arxiv.org/abs/2611.33786)|null|
 |**2026-11-25**|**Development of a low-level radio frequency system for remote in situ superconducting radio frequency cavity measurements and calibrations in conduction-cooling systems**|C. Lim et.al.|[2611.33680](http://arxiv.org/abs/2611.33680)|null|
+|**2026-11-25**|**Spectral Boundary Failures in Voiceless Obstruents Across Modern Neural TTS Architectures**|Sriyugesh Bhyravajjula et.al.|[2611.35127](http://arxiv.org/abs/2611.35127)|null|
 |**2026-11-24**|**BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models**|Y. Lu et.al.|[2611.30723](http://arxiv.org/abs/2611.30723)|null|
-|**2026-11-24**|**Quantum-Inspired Tensor Train Spectral Solver for High-Resolution PDEs with Non-Periodic Boundary Conditions**|Sascha H. Hauck et.al.|[2611.32968](http://arxiv.org/abs/2611.32968)|null|
 |**2026-11-24**|**Exact Solutions and a Critical-Damping Threshold for a Nonlinear Transport-Wave Equation**|Sameh Gana et.al.|[2611.32346](http://arxiv.org/abs/2611.32346)|null|
 |**2026-11-24**|**Putting a Robot on a Phone Call: Layered Signaling, Bounded Occupancy and Turn Arbitration over WebRTC**|Zheyuan Zhang et.al.|[2611.32308](http://arxiv.org/abs/2611.32308)|null|
 |**2026-11-24**|**Adaptive Blockwise Tensor Trains for Stochastic Finite-Volume Methods with Uncertain Geometry**|William P. Gammel et.al.|[2611.33529](http://arxiv.org/abs/2611.33529)|null|
@@ -2833,5 +2842,5 @@
 |**2017-09-26**|**Statistical Parametric Speech Synthesis Incorporating Generative Adversarial Networks**|Yuki Saito et.al.|[1709.08041](http://arxiv.org/abs/1709.08041)|null|
 |**2016-08-19**|**DNN-based Speech Synthesis for Indian Languages from ASCII text**|Srikanth Ronanki et.al.|[1608.05374](http://arxiv.org/abs/1608.05374)|null|
 
-<p align=right>(<a href=#updated-on-20261129>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
 
