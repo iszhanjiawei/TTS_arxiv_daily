@@ -1,4 +1,4 @@
-## Updated on 2026.12.02
+## Updated on 2026.12.03
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,6 +14,26 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-02**|**Targeted Data Augmentation and Class-Aware Training for Bilingual Nonverbal Vocalization Recognition**|Yun Chen et.al.|[2612.03742](http://arxiv.org/abs/2612.03742)|null|
+|**2026-12-02**|**Beyond Recognition Accuracy: Efficient CPU Streaming ASR for Dysarthric Speech**|Sanjid Hasan et.al.|[2612.03556](http://arxiv.org/abs/2612.03556)|null|
+|**2026-12-02**|**Scaling Gain Estimator: Learning to Allocate Test-Time Compute Dynamically for Vision-Language-Action Models**|Yangchenchen Jin et.al.|[2612.02941](http://arxiv.org/abs/2612.02941)|null|
+|**2026-12-01**|**Universal Thermodynamic Topology, Quasinormal Modes and Grey-Body Factors for a Class of Lorentz-Violating and Nonlinear-Electrodynamics Black Holes**|Saleh Alshammari et.al.|[2612.02274](http://arxiv.org/abs/2612.02274)|null|
+|**2026-12-01**|**Dr.EMO: De-biased Reward Optimization for Emotionally Expressive Text-to-Speech**|Haishu Zhao et.al.|[2612.01849](http://arxiv.org/abs/2612.01849)|null|
+|**2026-12-01**|**Exploring Text-to-Speech as a Data Source for Speaker Diarization**|Sofia Kostandian et.al.|[2612.01804](http://arxiv.org/abs/2612.01804)|null|
+|**2026-12-01**|**Spectral Quantized Tensorization: One Compressed Log-Spectrum for All Powers of Covariance and Precision Operators**|Hiroki Hasegawa et.al.|[2612.01758](http://arxiv.org/abs/2612.01758)|null|
+|**2026-12-01**|**Can a Voice Change Its Medium? A 0.1%-Parameter Bridge Between Frozen Speech Giants**|Shengjie Chen et.al.|[2612.01594](http://arxiv.org/abs/2612.01594)|null|
+|**2026-12-01**|**Recoverability Is Not Rule Learning: A Diagnostic Framework for Phonological Probing of Speech SSL Models**|Sneha Ray Barman et.al.|[2612.01164](http://arxiv.org/abs/2612.01164)|null|
+|**2026-12-01**|**Do Fillers Reveal Generator Fingerprints? Shared Traces, Condition Shift and Transfer in Speech Deepfake Attribution**|Tarini Sai Padmanabhuni et.al.|[2612.01053](http://arxiv.org/abs/2612.01053)|null|
+|**2026-12-01**|**Polynomial upper bounds on Sobolev norms for the 4D energy-critical NLS on irrational tori: the small-energy case**|Xilu Zhu et.al.|[2612.00977](http://arxiv.org/abs/2612.00977)|null|
+|**2026-12-01**|**UTMOST: A Multi-Task Model for Assessing Emotional Speech Synthesis**|Joonyong Park et.al.|[2612.00824](http://arxiv.org/abs/2612.00824)|null|
+|**2026-11-30**|**LFM3 Technical Report**|Mayank Agarwal et.al.|[2612.00514](http://arxiv.org/abs/2612.00514)|null|
+|**2026-11-30**|**Tensor network structured neural networks**|Rizheng Huang et.al.|[2611.41767](http://arxiv.org/abs/2611.41767)|null|
+|**2026-11-30**|**TEN-NO: Tensor Neural Operator**|Jinchen Wang et.al.|[2611.41738](http://arxiv.org/abs/2611.41738)|null|
+|**2026-11-30**|**HapTwin: Learning Articulated Object Dynamics from a Single Visuo-Haptic Hand Interaction**|Tiantian Wei et.al.|[2611.41593](http://arxiv.org/abs/2611.41593)|null|
+|**2026-11-30**|**Adaptive BML**|Travis Gagie et.al.|[2611.41096](http://arxiv.org/abs/2611.41096)|null|
+|**2026-11-30**|**Listenability of Synthetic Speech: On the Effect of Linguistic Registers in Text-to-Speech Input**|Maja Jønck Hjuler et.al.|[2611.40840](http://arxiv.org/abs/2611.40840)|null|
+|**2026-11-30**|**EcoVid: Efficient Code to Video with a Token-Saving and Geometry-Aware Agent Harness**|Zexuan Yan et.al.|[2611.40472](http://arxiv.org/abs/2611.40472)|null|
+|**2026-11-30**|**Numerical Linear Algebra, Explained: Twenty Problem Resolutions**|Matthew J. Colbrook et.al.|[2611.40370](http://arxiv.org/abs/2611.40370)|null|
 |**2026-11-27**|**Quantifying and Bridging the Spoken--Written Vocabulary Gap in Japanese TTS with Large-Scale Ruby-Guided Speech Synthesis**|Hikaru Asano et.al.|[2611.37197](http://arxiv.org/abs/2611.37197)|null|
 |**2026-11-27**|**WaveRVQ: Iterative Residual Vector Quantization in the Waveform Domain for Neural Audio Coding**|Jin Sakuma et.al.|[2611.36921](http://arxiv.org/abs/2611.36921)|null|
 |**2026-11-26**|**Quantum-Inspired Tensor Train Spectral Solver for High-Resolution PDEs with Non-Periodic Boundary Conditions**|Sascha H. Hauck et.al.|[2611.32968](http://arxiv.org/abs/2611.32968)|null|
@@ -2842,5 +2862,5 @@
 |**2017-09-26**|**Statistical Parametric Speech Synthesis Incorporating Generative Adversarial Networks**|Yuki Saito et.al.|[1709.08041](http://arxiv.org/abs/1709.08041)|null|
 |**2016-08-19**|**DNN-based Speech Synthesis for Indian Languages from ASCII text**|Srikanth Ronanki et.al.|[1608.05374](http://arxiv.org/abs/1608.05374)|null|
 
-<p align=right>(<a href=#updated-on-20261202>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
 
