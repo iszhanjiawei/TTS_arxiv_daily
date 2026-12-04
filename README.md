@@ -1,4 +1,4 @@
-## Updated on 2026.12.03
+## Updated on 2026.12.04
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,9 +14,19 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-03**|**Fast Training, Faster Inference: Mask-Driven Multi-Token Prediction for Speech LLMs**|Haoning Xu et.al.|[2612.06192](http://arxiv.org/abs/2612.06192)|null|
+|**2026-12-03**|**Randomized Incremental Tensor Train Decomposition with Applications to Dynamic Mode Decomposition**|Mariana Martínez Aguilar et.al.|[2612.06048](http://arxiv.org/abs/2612.06048)|null|
+|**2026-12-03**|**Pollock Visual Algebra: Prime-Factor Drip Paintings with Homomorphic Composition and Geometric Resilience**|Leonardo Araújo et.al.|[2612.05811](http://arxiv.org/abs/2612.05811)|null|
+|**2026-12-03**|**EmoPilot: Label-Free Emotion Cue Prediction for Zero-Shot Text-to-Speech**|Yiyang Chen et.al.|[2612.05671](http://arxiv.org/abs/2612.05671)|null|
+|**2026-12-03**|**Heard but Not Spoken: Locating and Mitigating the Paralinguistic Bottleneck in Spoken Language Models with Warning-Elicited Preference Training**|Hsiao-Ying Huang et.al.|[2612.05670](http://arxiv.org/abs/2612.05670)|null|
+|**2026-12-03**|**Learning to Speak Before Learning to Read: Conversational Speech Pretraining for Text-to-Speech**|Bagzhan Karl et.al.|[2612.05410](http://arxiv.org/abs/2612.05410)|null|
+|**2026-12-03**|**Reveal Time Distribution Distillation: Accelerating Masked Diffusion Text to Speech**|Akash Paswan et.al.|[2612.05282](http://arxiv.org/abs/2612.05282)|null|
+|**2026-12-03**|**EduCS: A Mandarin-English Code-Switched Educational Corpus with IPA Annotations for Speech Generation**|Chang Liu et.al.|[2612.05123](http://arxiv.org/abs/2612.05123)|null|
+|**2026-12-03**|**Born-FTT:Quantum-Inspired Density Estimation via Neural Functional Tensor Trains**|Yani Feng et.al.|[2612.04912](http://arxiv.org/abs/2612.04912)|null|
 |**2026-12-02**|**Targeted Data Augmentation and Class-Aware Training for Bilingual Nonverbal Vocalization Recognition**|Yun Chen et.al.|[2612.03742](http://arxiv.org/abs/2612.03742)|null|
 |**2026-12-02**|**Beyond Recognition Accuracy: Efficient CPU Streaming ASR for Dysarthric Speech**|Sanjid Hasan et.al.|[2612.03556](http://arxiv.org/abs/2612.03556)|null|
 |**2026-12-02**|**Scaling Gain Estimator: Learning to Allocate Test-Time Compute Dynamically for Vision-Language-Action Models**|Yangchenchen Jin et.al.|[2612.02941](http://arxiv.org/abs/2612.02941)|null|
+|**2026-12-02**|**AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks**|Gardenia Liu et.al.|[2612.04598](http://arxiv.org/abs/2612.04598)|null|
 |**2026-12-01**|**Universal Thermodynamic Topology, Quasinormal Modes and Grey-Body Factors for a Class of Lorentz-Violating and Nonlinear-Electrodynamics Black Holes**|Saleh Alshammari et.al.|[2612.02274](http://arxiv.org/abs/2612.02274)|null|
 |**2026-12-01**|**Dr.EMO: De-biased Reward Optimization for Emotionally Expressive Text-to-Speech**|Haishu Zhao et.al.|[2612.01849](http://arxiv.org/abs/2612.01849)|null|
 |**2026-12-01**|**Exploring Text-to-Speech as a Data Source for Speaker Diarization**|Sofia Kostandian et.al.|[2612.01804](http://arxiv.org/abs/2612.01804)|null|
@@ -26,6 +36,7 @@
 |**2026-12-01**|**Do Fillers Reveal Generator Fingerprints? Shared Traces, Condition Shift and Transfer in Speech Deepfake Attribution**|Tarini Sai Padmanabhuni et.al.|[2612.01053](http://arxiv.org/abs/2612.01053)|null|
 |**2026-12-01**|**Polynomial upper bounds on Sobolev norms for the 4D energy-critical NLS on irrational tori: the small-energy case**|Xilu Zhu et.al.|[2612.00977](http://arxiv.org/abs/2612.00977)|null|
 |**2026-12-01**|**UTMOST: A Multi-Task Model for Assessing Emotional Speech Synthesis**|Joonyong Park et.al.|[2612.00824](http://arxiv.org/abs/2612.00824)|null|
+|**2026-12-01**|**Building on HINA: Exploring Complementary Static and Temporal Higher-Order Topological Extensions in Human-AI Co-Writing**|Koichi Yasutake et.al.|[2612.04402](http://arxiv.org/abs/2612.04402)|null|
 |**2026-11-30**|**LFM3 Technical Report**|Mayank Agarwal et.al.|[2612.00514](http://arxiv.org/abs/2612.00514)|null|
 |**2026-11-30**|**Tensor network structured neural networks**|Rizheng Huang et.al.|[2611.41767](http://arxiv.org/abs/2611.41767)|null|
 |**2026-11-30**|**TEN-NO: Tensor Neural Operator**|Jinchen Wang et.al.|[2611.41738](http://arxiv.org/abs/2611.41738)|null|
@@ -2862,5 +2873,5 @@
 |**2017-09-26**|**Statistical Parametric Speech Synthesis Incorporating Generative Adversarial Networks**|Yuki Saito et.al.|[1709.08041](http://arxiv.org/abs/1709.08041)|null|
 |**2016-08-19**|**DNN-based Speech Synthesis for Indian Languages from ASCII text**|Srikanth Ronanki et.al.|[1608.05374](http://arxiv.org/abs/1608.05374)|null|
 
-<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
 
