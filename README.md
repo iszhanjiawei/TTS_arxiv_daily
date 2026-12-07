@@ -1,4 +1,4 @@
-## Updated on 2026.12.06
+## Updated on 2026.12.07
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,6 +14,12 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-04**|**VoXtream3: Efficient Streaming Multilingual TTS**|Nikita Torgashov et.al.|[2612.07804](http://arxiv.org/abs/2612.07804)|null|
+|**2026-12-04**|**How Much Data Does Uzbek Speech Synthesis Need? Fine-Tuning F5-TTS Versus Training VITS**|Ilyos Khujayarov et.al.|[2612.07608](http://arxiv.org/abs/2612.07608)|null|
+|**2026-12-04**|**Right for the Wrong Reasons: Trivial Shortcuts in Audio Deepfake Datasets**|Nicolas M. Müller et.al.|[2612.07089](http://arxiv.org/abs/2612.07089)|null|
+|**2026-12-04**|**Conservation laws in post-eikonal ray dynamics**|Finnian Gray et.al.|[2612.07004](http://arxiv.org/abs/2612.07004)|null|
+|**2026-12-04**|**Quantized Tensor-Train PageRank: Exact Ranks, Positive Approximations, and Structured Solvers**|El Hachimi Anas et.al.|[2612.07003](http://arxiv.org/abs/2612.07003)|null|
+|**2026-12-04**|**Rethinking Text-First Pretraining for Audio Language Models**|Joosung Lee et.al.|[2612.06721](http://arxiv.org/abs/2612.06721)|null|
 |**2026-12-03**|**Fast Training, Faster Inference: Mask-Driven Multi-Token Prediction for Speech LLMs**|Haoning Xu et.al.|[2612.06192](http://arxiv.org/abs/2612.06192)|null|
 |**2026-12-03**|**Randomized Incremental Tensor Train Decomposition with Applications to Dynamic Mode Decomposition**|Mariana Martínez Aguilar et.al.|[2612.06048](http://arxiv.org/abs/2612.06048)|null|
 |**2026-12-03**|**Pollock Visual Algebra: Prime-Factor Drip Paintings with Homomorphic Composition and Geometric Resilience**|Leonardo Araújo et.al.|[2612.05811](http://arxiv.org/abs/2612.05811)|null|
@@ -23,6 +29,7 @@
 |**2026-12-03**|**Reveal Time Distribution Distillation: Accelerating Masked Diffusion Text to Speech**|Akash Paswan et.al.|[2612.05282](http://arxiv.org/abs/2612.05282)|null|
 |**2026-12-03**|**EduCS: A Mandarin-English Code-Switched Educational Corpus with IPA Annotations for Speech Generation**|Chang Liu et.al.|[2612.05123](http://arxiv.org/abs/2612.05123)|null|
 |**2026-12-03**|**Born-FTT:Quantum-Inspired Density Estimation via Neural Functional Tensor Trains**|Yani Feng et.al.|[2612.04912](http://arxiv.org/abs/2612.04912)|null|
+|**2026-12-03**|**AutoG2P: Efficient and Automated Sentence-Level Grapheme-to-Phoneme Annotation for Low-Resource Languages with Persian as a Case Study**|Mehrdad Naderi et.al.|[2612.06464](http://arxiv.org/abs/2612.06464)|null|
 |**2026-12-02**|**Targeted Data Augmentation and Class-Aware Training for Bilingual Nonverbal Vocalization Recognition**|Yun Chen et.al.|[2612.03742](http://arxiv.org/abs/2612.03742)|null|
 |**2026-12-02**|**Beyond Recognition Accuracy: Efficient CPU Streaming ASR for Dysarthric Speech**|Sanjid Hasan et.al.|[2612.03556](http://arxiv.org/abs/2612.03556)|null|
 |**2026-12-02**|**Scaling Gain Estimator: Learning to Allocate Test-Time Compute Dynamically for Vision-Language-Action Models**|Yangchenchen Jin et.al.|[2612.02941](http://arxiv.org/abs/2612.02941)|null|
@@ -2873,5 +2880,5 @@
 |**2017-09-26**|**Statistical Parametric Speech Synthesis Incorporating Generative Adversarial Networks**|Yuki Saito et.al.|[1709.08041](http://arxiv.org/abs/1709.08041)|null|
 |**2016-08-19**|**DNN-based Speech Synthesis for Indian Languages from ASCII text**|Srikanth Ronanki et.al.|[1608.05374](http://arxiv.org/abs/1608.05374)|null|
 
-<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
 
