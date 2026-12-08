@@ -14,6 +14,14 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-07**|**How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies**|Shantanu Jaiswal et.al.|[2612.11710](http://arxiv.org/abs/2612.11710)|null|
+|**2026-12-07**|**Examining Phone Interpolation in Text-to-Speech Continua for Speech Perception Research: A Test of the Ganong Effect**|Ariadna Sanchez et.al.|[2612.11353](http://arxiv.org/abs/2612.11353)|null|
+|**2026-12-07**|**UniGen: Towards Unified Multimodal Generative Modeling for Simultaneous Language-Guided Speech and Image Synthesis**|Chung Tran et.al.|[2612.10625](http://arxiv.org/abs/2612.10625)|null|
+|**2026-12-07**|**Speak Better via Simultaneous Listening and Speaking in Unified Decoder-Only LLMs**|Chung Tran et.al.|[2612.10604](http://arxiv.org/abs/2612.10604)|null|
+|**2026-12-07**|**Short-duration flares on T Tauri stars detected with Kiso Tomo-e Gozen at a 1-second cadence**|Shodai Nezu et.al.|[2612.10271](http://arxiv.org/abs/2612.10271)|null|
+|**2026-12-06**|**Janus-Talker: Dual-Route Affective-Cognitive Empathy Understanding for Conversational Speech Synthesis**|Zhenqi Jia et.al.|[2612.09697](http://arxiv.org/abs/2612.09697)|null|
+|**2026-12-05**|**JELLO: Learning to Loop Diffusion Transformers for Reward Alignment**|Leo Zhu et.al.|[2612.09015](http://arxiv.org/abs/2612.09015)|null|
+|**2026-12-05**|**Spero-1: An open-weight English text-to-speech system with zero-MOS post-training, defect-gated synthesis, and lossless Triton serving**|Sezgin Saygili et.al.|[2612.08475](http://arxiv.org/abs/2612.08475)|null|
 |**2026-12-04**|**VoXtream3: Efficient Streaming Multilingual TTS**|Nikita Torgashov et.al.|[2612.07804](http://arxiv.org/abs/2612.07804)|null|
 |**2026-12-04**|**How Much Data Does Uzbek Speech Synthesis Need? Fine-Tuning F5-TTS Versus Training VITS**|Ilyos Khujayarov et.al.|[2612.07608](http://arxiv.org/abs/2612.07608)|null|
 |**2026-12-04**|**Right for the Wrong Reasons: Trivial Shortcuts in Audio Deepfake Datasets**|Nicolas M. Müller et.al.|[2612.07089](http://arxiv.org/abs/2612.07089)|null|
