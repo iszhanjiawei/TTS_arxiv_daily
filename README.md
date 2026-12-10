@@ -1,4 +1,4 @@
-## Updated on 2026.12.09
+## Updated on 2026.12.10
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,17 +14,25 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-09**|**Diffusion Test-Time Scaling via Memory-Induced Sampling and Detail-Sensitive Reward**|Yining Huang et.al.|[2612.14244](http://arxiv.org/abs/2612.14244)|null|
+|**2026-12-08**|**Examining Phone Interpolation in Text-to-Speech Continua for Speech Perception Research: A Test of the Ganong Effect**|Ariadna Sanchez et.al.|[2612.11353](http://arxiv.org/abs/2612.11353)|null|
+|**2026-12-08**|**Streaming Speech Generation over CXL Shared Memory**|Mujahid Al Rafi et.al.|[2612.13683](http://arxiv.org/abs/2612.13683)|null|
+|**2026-12-08**|**TT-ET: Complexity of jointly scheduling time-triggered and event-triggered jobs on a single resource**|David Fischer et.al.|[2612.12795](http://arxiv.org/abs/2612.12795)|null|
+|**2026-12-08**|**Beyond Intelligibility: Minute-Long Lip-to-Speech**|Hayata Yuasa et.al.|[2612.12748](http://arxiv.org/abs/2612.12748)|null|
+|**2026-12-08**|**Beyond Hard Transcripts: A Continuous Interface to Pre-trained TTS for Dysarthric Speech Reconstruction**|Haoshen Wang et.al.|[2612.12745](http://arxiv.org/abs/2612.12745)|null|
+|**2026-12-08**|**The Strauss exponent for strongly damped waves: the radial case**|Wenhui Chen et.al.|[2612.12667](http://arxiv.org/abs/2612.12667)|null|
+|**2026-12-07**|**Right for the Wrong Reasons: Trivial Shortcuts in Audio Deepfake Datasets**|Nicolas M. Müller et.al.|[2612.07089](http://arxiv.org/abs/2612.07089)|null|
 |**2026-12-07**|**How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies**|Shantanu Jaiswal et.al.|[2612.11710](http://arxiv.org/abs/2612.11710)|null|
-|**2026-12-07**|**Examining Phone Interpolation in Text-to-Speech Continua for Speech Perception Research: A Test of the Ganong Effect**|Ariadna Sanchez et.al.|[2612.11353](http://arxiv.org/abs/2612.11353)|null|
 |**2026-12-07**|**UniGen: Towards Unified Multimodal Generative Modeling for Simultaneous Language-Guided Speech and Image Synthesis**|Chung Tran et.al.|[2612.10625](http://arxiv.org/abs/2612.10625)|null|
 |**2026-12-07**|**Speak Better via Simultaneous Listening and Speaking in Unified Decoder-Only LLMs**|Chung Tran et.al.|[2612.10604](http://arxiv.org/abs/2612.10604)|null|
 |**2026-12-07**|**Short-duration flares on T Tauri stars detected with Kiso Tomo-e Gozen at a 1-second cadence**|Shodai Nezu et.al.|[2612.10271](http://arxiv.org/abs/2612.10271)|null|
+|**2026-12-07**|**Beyond Mel-Spectrograms: Continuous Codec Latents as Acoustic Targets for Alignment-Free Flow-Matching TTS**|Gauri Tripathi et.al.|[2612.12071](http://arxiv.org/abs/2612.12071)|null|
 |**2026-12-06**|**Janus-Talker: Dual-Route Affective-Cognitive Empathy Understanding for Conversational Speech Synthesis**|Zhenqi Jia et.al.|[2612.09697](http://arxiv.org/abs/2612.09697)|null|
 |**2026-12-05**|**JELLO: Learning to Loop Diffusion Transformers for Reward Alignment**|Leo Zhu et.al.|[2612.09015](http://arxiv.org/abs/2612.09015)|null|
 |**2026-12-05**|**Spero-1: An open-weight English text-to-speech system with zero-MOS post-training, defect-gated synthesis, and lossless Triton serving**|Sezgin Saygili et.al.|[2612.08475](http://arxiv.org/abs/2612.08475)|null|
+|**2026-12-05**|**SkyAudio-V1: Full-Scene Audio Understanding, Generation, and Editing**|Guibin Chen et.al.|[2612.11830](http://arxiv.org/abs/2612.11830)|null|
 |**2026-12-04**|**VoXtream3: Efficient Streaming Multilingual TTS**|Nikita Torgashov et.al.|[2612.07804](http://arxiv.org/abs/2612.07804)|null|
 |**2026-12-04**|**How Much Data Does Uzbek Speech Synthesis Need? Fine-Tuning F5-TTS Versus Training VITS**|Ilyos Khujayarov et.al.|[2612.07608](http://arxiv.org/abs/2612.07608)|null|
-|**2026-12-04**|**Right for the Wrong Reasons: Trivial Shortcuts in Audio Deepfake Datasets**|Nicolas M. Müller et.al.|[2612.07089](http://arxiv.org/abs/2612.07089)|null|
 |**2026-12-04**|**Conservation laws in post-eikonal ray dynamics**|Finnian Gray et.al.|[2612.07004](http://arxiv.org/abs/2612.07004)|null|
 |**2026-12-04**|**Quantized Tensor-Train PageRank: Exact Ranks, Positive Approximations, and Structured Solvers**|El Hachimi Anas et.al.|[2612.07003](http://arxiv.org/abs/2612.07003)|null|
 |**2026-12-04**|**Rethinking Text-First Pretraining for Audio Language Models**|Joosung Lee et.al.|[2612.06721](http://arxiv.org/abs/2612.06721)|null|
@@ -2888,5 +2896,5 @@
 |**2017-09-26**|**Statistical Parametric Speech Synthesis Incorporating Generative Adversarial Networks**|Yuki Saito et.al.|[1709.08041](http://arxiv.org/abs/1709.08041)|null|
 |**2016-08-19**|**DNN-based Speech Synthesis for Indian Languages from ASCII text**|Srikanth Ronanki et.al.|[1608.05374](http://arxiv.org/abs/1608.05374)|null|
 
-<p align=right>(<a href=#updated-on-20261209>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
 
