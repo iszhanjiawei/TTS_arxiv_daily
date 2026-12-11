@@ -1,4 +1,4 @@
-## Updated on 2026.12.10
+## Updated on 2026.12.11
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,7 +14,21 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-10**|**Global regular solutions and their large-time behaviour in one-dimensional thermoelasticity with temperature-dependent heat conductivity and nonlinear thermal stress**|Piotr Michał Bies et.al.|[2612.16955](http://arxiv.org/abs/2612.16955)|null|
+|**2026-12-10**|**LongCat-AudioDiT2: Unified Post-Training for Autoregressive and Non-Autoregressive Diffusion TTS**|Detai Xin et.al.|[2612.16022](http://arxiv.org/abs/2612.16022)|null|
 |**2026-12-09**|**Diffusion Test-Time Scaling via Memory-Induced Sampling and Detail-Sensitive Reward**|Yining Huang et.al.|[2612.14244](http://arxiv.org/abs/2612.14244)|null|
+|**2026-12-09**|**Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators for Heterogeneous Agent Serving Clusters**|Haoran Wu et.al.|[2612.15798](http://arxiv.org/abs/2612.15798)|null|
+|**2026-12-09**|**Constraining the two-loop EFTofLSS dark matter counterterms with weak lensing**|Despoina Farakou et.al.|[2612.15432](http://arxiv.org/abs/2612.15432)|null|
+|**2026-12-09**|**How Trustworthy Are Partial Spoof Detectors? A Cross-Domain Operational Audit for Speaker Recognition**|Yash Sukhdeve et.al.|[2612.15384](http://arxiv.org/abs/2612.15384)|null|
+|**2026-12-09**|**On asymptotic stability of abcd solitary waves: the Kaup-Broer-Kupershmidt case**|Christopher Maulén et.al.|[2612.15381](http://arxiv.org/abs/2612.15381)|null|
+|**2026-12-09**|**Mid-Layer Speech Alignment: From 2.4-Second Closed-Form Ridge to Local Full-Duplex Tool-Using Voice Agents**|Aswin Chandrasekaran et.al.|[2612.14970](http://arxiv.org/abs/2612.14970)|null|
+|**2026-12-09**|**Gravitational collapse into a general static spherically symmetric black hole**|Armin Sadeghi et.al.|[2612.14859](http://arxiv.org/abs/2612.14859)|null|
+|**2026-12-09**|**Phase-leading simulated bifurcation for combinatorial optimization**|Rui Zhang et.al.|[2612.14745](http://arxiv.org/abs/2612.14745)|null|
+|**2026-12-09**|**Content-Stratified Evaluation of Adapted Neural-Codec TTS for Health Communication in Low Resource Languages**|AbdulQahhar Abimbola Okenla et.al.|[2612.14602](http://arxiv.org/abs/2612.14602)|null|
+|**2026-12-09**|**GeoAct: Explicit Geometric Action Decoding for Vision-Language-Action Models**|Jiahui Zhang et.al.|[2612.14599](http://arxiv.org/abs/2612.14599)|null|
+|**2026-12-09**|**Xing-Audio Technical Report**|Yidan Cao et.al.|[2612.14389](http://arxiv.org/abs/2612.14389)|null|
+|**2026-12-09**|**Easy to Reconstruct, Hard to Generate: Measuring the Writability of Speech Generation Targets**|Jie Jin et.al.|[2612.14317](http://arxiv.org/abs/2612.14317)|null|
+|**2026-12-09**|**Consensus Is Not Evidence: Rethinking Self-Reward for Test-Time VLM Improvement**|Mingsi Liu et.al.|[2612.14308](http://arxiv.org/abs/2612.14308)|null|
 |**2026-12-08**|**Examining Phone Interpolation in Text-to-Speech Continua for Speech Perception Research: A Test of the Ganong Effect**|Ariadna Sanchez et.al.|[2612.11353](http://arxiv.org/abs/2612.11353)|null|
 |**2026-12-08**|**Streaming Speech Generation over CXL Shared Memory**|Mujahid Al Rafi et.al.|[2612.13683](http://arxiv.org/abs/2612.13683)|null|
 |**2026-12-08**|**TT-ET: Complexity of jointly scheduling time-triggered and event-triggered jobs on a single resource**|David Fischer et.al.|[2612.12795](http://arxiv.org/abs/2612.12795)|null|
@@ -2896,5 +2910,5 @@
 |**2017-09-26**|**Statistical Parametric Speech Synthesis Incorporating Generative Adversarial Networks**|Yuki Saito et.al.|[1709.08041](http://arxiv.org/abs/1709.08041)|null|
 |**2016-08-19**|**DNN-based Speech Synthesis for Indian Languages from ASCII text**|Srikanth Ronanki et.al.|[1608.05374](http://arxiv.org/abs/1608.05374)|null|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
