@@ -1,4 +1,4 @@
-## Updated on 2026.12.13
+## Updated on 2026.12.14
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,6 +14,8 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-11**|**WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models**|Tianle Liang et.al.|[2612.18324](http://arxiv.org/abs/2612.18324)|null|
+|**2026-12-11**|**Sharp $L^p$ bounds for $k$ -parameter spherical maximal function**|Aswin Govindan Sheri et.al.|[2612.18176](http://arxiv.org/abs/2612.18176)|null|
 |**2026-12-10**|**Global regular solutions and their large-time behaviour in one-dimensional thermoelasticity with temperature-dependent heat conductivity and nonlinear thermal stress**|Piotr Michał Bies et.al.|[2612.16955](http://arxiv.org/abs/2612.16955)|null|
 |**2026-12-10**|**LongCat-AudioDiT2: Unified Post-Training for Autoregressive and Non-Autoregressive Diffusion TTS**|Detai Xin et.al.|[2612.16022](http://arxiv.org/abs/2612.16022)|null|
 |**2026-12-09**|**Diffusion Test-Time Scaling via Memory-Induced Sampling and Detail-Sensitive Reward**|Yining Huang et.al.|[2612.14244](http://arxiv.org/abs/2612.14244)|null|
@@ -2910,5 +2912,5 @@
 |**2017-09-26**|**Statistical Parametric Speech Synthesis Incorporating Generative Adversarial Networks**|Yuki Saito et.al.|[1709.08041](http://arxiv.org/abs/1709.08041)|null|
 |**2016-08-19**|**DNN-based Speech Synthesis for Indian Languages from ASCII text**|Srikanth Ronanki et.al.|[1608.05374](http://arxiv.org/abs/1608.05374)|null|
 
-<p align=right>(<a href=#updated-on-20261213>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261214>back to top</a>)</p>
 
