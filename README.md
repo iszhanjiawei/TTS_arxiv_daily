@@ -1,4 +1,4 @@
-## Updated on 2026.12.14
+## Updated on 2026.12.15
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,8 +14,26 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-14**|**Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models**|Changhao Pan et.al.|[2612.22854](http://arxiv.org/abs/2612.22854)|null|
+|**2026-12-14**|**TEMPO-P: Evidence-Aware Temporal Path Optimization for Ordered Multimodal Event Retrieval in Video**|Minh-Huy Tran et.al.|[2612.22770](http://arxiv.org/abs/2612.22770)|null|
+|**2026-12-14**|**Asymptotically flat boson stars in nonminimally coupled vector-tensor gravity**|Long-Xing Huang et.al.|[2612.22570](http://arxiv.org/abs/2612.22570)|null|
+|**2026-12-14**|**BED: Boundary and Expansion Driven Framework for Accelerating Speech Generation**|Dongfu Song et.al.|[2612.21896](http://arxiv.org/abs/2612.21896)|null|
+|**2026-12-14**|**AFTER: Intrinsic Alignment Feedback for Robust and Alignment-Aware Text-to-Speech**|Hankun Wang et.al.|[2612.21839](http://arxiv.org/abs/2612.21839)|null|
+|**2026-12-14**|**Thanks for Failing: Better Test-Time Search from Wrong Attempts**|Zirui Wang et.al.|[2612.21487](http://arxiv.org/abs/2612.21487)|null|
+|**2026-12-14**|**Think Acoustically, Speak Expressively: Zero-Resource Agent-Driven Synthesis for Controllable Speech Dialogue**|Siyuan Zhang et.al.|[2612.21454](http://arxiv.org/abs/2612.21454)|null|
+|**2026-12-14**|**EchoSeal: Robust Message-Conditioned Generative Speech Watermarking across Frozen Neural Vocoders**|Jihao Hou et.al.|[2612.21367](http://arxiv.org/abs/2612.21367)|null|
+|**2026-12-13**|**QVăn-30B: A Unified Bidirectional Vietnamese Speech, Historical Woodblock Vision, and Chu Nôm Cultural Heritage Model**|Van Le et.al.|[2612.20962](http://arxiv.org/abs/2612.20962)|null|
+|**2026-12-13**|**Divisor-product minimum and maximum functions: structure and asymptotics**|Jing Zhang et.al.|[2612.20833](http://arxiv.org/abs/2612.20833)|null|
+|**2026-12-13**|**Hojo-TTS-Light V2 Technical Report**|Feipeng Wang et.al.|[2612.20795](http://arxiv.org/abs/2612.20795)|null|
+|**2026-12-13**|**LISTEN: A General Listwise Speech Reward Model with Test-Time Position Debiasing**|Songcheng Xu et.al.|[2612.20609](http://arxiv.org/abs/2612.20609)|null|
+|**2026-12-12**|**Factor-splitting tensor trains for high-accuracy pricing of worst-of autocallables**|Xiaotian Xu et.al.|[2612.20293](http://arxiv.org/abs/2612.20293)|null|
+|**2026-12-12**|**Fine-Tuning Orpheus-3B for Tajik Speech Synthesis**|Tohir Saidzoda et.al.|[2612.20173](http://arxiv.org/abs/2612.20173)|null|
+|**2026-12-12**|**Irodori-TTS v5 Technical Report**|Chihiro Arata et.al.|[2612.20156](http://arxiv.org/abs/2612.20156)|null|
 |**2026-12-11**|**WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models**|Tianle Liang et.al.|[2612.18324](http://arxiv.org/abs/2612.18324)|null|
 |**2026-12-11**|**Sharp $L^p$ bounds for $k$ -parameter spherical maximal function**|Aswin Govindan Sheri et.al.|[2612.18176](http://arxiv.org/abs/2612.18176)|null|
+|**2026-12-11**|**Surface $p$-wave magnetism in Mn$_5$Si$_3$**|Jaafar N. Ansari et.al.|[2612.18929](http://arxiv.org/abs/2612.18929)|null|
+|**2026-12-11**|**VoiceJudge: Human-Aligned Reward Models for Multidimensional Speech Evaluation and Post-Training**|Jingbin Hu et.al.|[2612.18832](http://arxiv.org/abs/2612.18832)|null|
+|**2026-12-11**|**A sharp lower bound for the stopping time of the string with dry friction**|Alain Haraux et.al.|[2612.22629](http://arxiv.org/abs/2612.22629)|null|
 |**2026-12-10**|**Global regular solutions and their large-time behaviour in one-dimensional thermoelasticity with temperature-dependent heat conductivity and nonlinear thermal stress**|Piotr Michał Bies et.al.|[2612.16955](http://arxiv.org/abs/2612.16955)|null|
 |**2026-12-10**|**LongCat-AudioDiT2: Unified Post-Training for Autoregressive and Non-Autoregressive Diffusion TTS**|Detai Xin et.al.|[2612.16022](http://arxiv.org/abs/2612.16022)|null|
 |**2026-12-09**|**Diffusion Test-Time Scaling via Memory-Induced Sampling and Detail-Sensitive Reward**|Yining Huang et.al.|[2612.14244](http://arxiv.org/abs/2612.14244)|null|
@@ -2912,5 +2930,5 @@
 |**2017-09-26**|**Statistical Parametric Speech Synthesis Incorporating Generative Adversarial Networks**|Yuki Saito et.al.|[1709.08041](http://arxiv.org/abs/1709.08041)|null|
 |**2016-08-19**|**DNN-based Speech Synthesis for Indian Languages from ASCII text**|Srikanth Ronanki et.al.|[1608.05374](http://arxiv.org/abs/1608.05374)|null|
 
-<p align=right>(<a href=#updated-on-20261214>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
 
