@@ -1,4 +1,4 @@
-## Updated on 2026.12.15
+## Updated on 2026.12.16
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,6 +14,8 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-15**|**Small Enough for One Core: Multilingual Streaming TTS with 4.6M Parameters**|Andrija Petrović et.al.|[2612.24460](http://arxiv.org/abs/2612.24460)|null|
+|**2026-12-15**|**Fermionic Love numbers of covariant loop quantum black holes**|Rundong Tang et.al.|[2612.23938](http://arxiv.org/abs/2612.23938)|null|
 |**2026-12-14**|**Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models**|Changhao Pan et.al.|[2612.22854](http://arxiv.org/abs/2612.22854)|null|
 |**2026-12-14**|**TEMPO-P: Evidence-Aware Temporal Path Optimization for Ordered Multimodal Event Retrieval in Video**|Minh-Huy Tran et.al.|[2612.22770](http://arxiv.org/abs/2612.22770)|null|
 |**2026-12-14**|**Asymptotically flat boson stars in nonminimally coupled vector-tensor gravity**|Long-Xing Huang et.al.|[2612.22570](http://arxiv.org/abs/2612.22570)|null|
@@ -2930,5 +2932,5 @@
 |**2017-09-26**|**Statistical Parametric Speech Synthesis Incorporating Generative Adversarial Networks**|Yuki Saito et.al.|[1709.08041](http://arxiv.org/abs/1709.08041)|null|
 |**2016-08-19**|**DNN-based Speech Synthesis for Indian Languages from ASCII text**|Srikanth Ronanki et.al.|[1608.05374](http://arxiv.org/abs/1608.05374)|null|
 
-<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261216>back to top</a>)</p>
 
