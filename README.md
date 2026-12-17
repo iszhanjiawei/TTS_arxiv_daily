@@ -14,6 +14,9 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-16**|**Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning**|Shihao Xu et.al.|[2612.27068](http://arxiv.org/abs/2612.27068)|null|
+|**2026-12-16**|**Point-source control of waves on the Bethe lattice: reachable sets and sharp control costs**|Kaïs Ammari et.al.|[2612.26629](http://arxiv.org/abs/2612.26629)|null|
+|**2026-12-16**|**A Functional Tensor Solver for Extremely Large-Scale Linear Systems**|Zhi-Long Han et.al.|[2612.26564](http://arxiv.org/abs/2612.26564)|null|
 |**2026-12-15**|**Small Enough for One Core: Multilingual Streaming TTS with 4.6M Parameters**|Andrija Petrović et.al.|[2612.24460](http://arxiv.org/abs/2612.24460)|null|
 |**2026-12-15**|**Fermionic Love numbers of covariant loop quantum black holes**|Rundong Tang et.al.|[2612.23938](http://arxiv.org/abs/2612.23938)|null|
 |**2026-12-14**|**Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models**|Changhao Pan et.al.|[2612.22854](http://arxiv.org/abs/2612.22854)|null|
