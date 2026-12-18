@@ -14,6 +14,11 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-17**|**CARDIO: An Echocardiography Foundation Model through Decoupled Self-supervised Learning of Cardiac Structure and Motion**|Xiyuan Wei et.al.|[2612.29373](http://arxiv.org/abs/2612.29373)|null|
+|**2026-12-17**|**Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling**|Shihao Xu et.al.|[2612.28948](http://arxiv.org/abs/2612.28948)|null|
+|**2026-12-17**|**Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech**|Project Alicization Team et.al.|[2612.28911](http://arxiv.org/abs/2612.28911)|null|
+|**2026-12-17**|**Duplex-Qwen3-4B: A Full-Duplex Language Model That Listens While It Speaks**|Aradhye Agarwal et.al.|[2612.28729](http://arxiv.org/abs/2612.28729)|null|
+|**2026-12-17**|**An Updated SynthPop Model for Microlensing Simulations II: Predictions and Implications for the Roman Galactic Bulge Time Domain Survey**|Mace J. Huston et.al.|[2612.27726](http://arxiv.org/abs/2612.27726)|null|
 |**2026-12-16**|**Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning**|Shihao Xu et.al.|[2612.27068](http://arxiv.org/abs/2612.27068)|null|
 |**2026-12-16**|**Point-source control of waves on the Bethe lattice: reachable sets and sharp control costs**|Kaïs Ammari et.al.|[2612.26629](http://arxiv.org/abs/2612.26629)|null|
 |**2026-12-16**|**A Functional Tensor Solver for Extremely Large-Scale Linear Systems**|Zhi-Long Han et.al.|[2612.26564](http://arxiv.org/abs/2612.26564)|null|
