@@ -1,4 +1,4 @@
-## Updated on 2026.12.20
+## Updated on 2026.12.21
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,11 +14,18 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-18**|**Beyond Weight Reconstruction: Layer-Wise Compression Sensitivity in Large Language Models**|Jorge Martínez Martín et.al.|[2612.30995](http://arxiv.org/abs/2612.30995)|null|
+|**2026-12-18**|**Semantic Compass: Directional Self-Check Test-Time Scaling for Prompt-Faithful Image Generation**|Yu Zhang et.al.|[2612.30338](http://arxiv.org/abs/2612.30338)|null|
+|**2026-12-18**|**Towards End-to-End Conversational Multi-Talker Speech-to-Speech Translation**|Haoyuan Yang et.al.|[2612.30247](http://arxiv.org/abs/2612.30247)|null|
+|**2026-12-18**|**An incremental tensor train decomposition for online extended dynamic mode decomposition**|Tatsuya Kishimoto et.al.|[2612.30122](http://arxiv.org/abs/2612.30122)|null|
+|**2026-12-18**|**PromptDub: Multimodal Director Prompts for Expressive Dubbing Resynthesis**|Waris Quamer et.al.|[2612.29967](http://arxiv.org/abs/2612.29967)|null|
 |**2026-12-17**|**CARDIO: An Echocardiography Foundation Model through Decoupled Self-supervised Learning of Cardiac Structure and Motion**|Xiyuan Wei et.al.|[2612.29373](http://arxiv.org/abs/2612.29373)|null|
 |**2026-12-17**|**Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling**|Shihao Xu et.al.|[2612.28948](http://arxiv.org/abs/2612.28948)|null|
 |**2026-12-17**|**Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech**|Project Alicization Team et.al.|[2612.28911](http://arxiv.org/abs/2612.28911)|null|
 |**2026-12-17**|**Duplex-Qwen3-4B: A Full-Duplex Language Model That Listens While It Speaks**|Aradhye Agarwal et.al.|[2612.28729](http://arxiv.org/abs/2612.28729)|null|
 |**2026-12-17**|**An Updated SynthPop Model for Microlensing Simulations II: Predictions and Implications for the Roman Galactic Bulge Time Domain Survey**|Mace J. Huston et.al.|[2612.27726](http://arxiv.org/abs/2612.27726)|null|
+|**2026-12-17**|**A parallel factored ADI method for Sylvester tensor equations in the tensor-train format**|Tianyi Shi et.al.|[2612.29616](http://arxiv.org/abs/2612.29616)|null|
+|**2026-12-17**|**TTS-Route: Query-Adaptive Test-Time Scaling Graphs on the Fly**|Fali Wang et.al.|[2612.29495](http://arxiv.org/abs/2612.29495)|null|
 |**2026-12-16**|**Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning**|Shihao Xu et.al.|[2612.27068](http://arxiv.org/abs/2612.27068)|null|
 |**2026-12-16**|**Point-source control of waves on the Bethe lattice: reachable sets and sharp control costs**|Kaïs Ammari et.al.|[2612.26629](http://arxiv.org/abs/2612.26629)|null|
 |**2026-12-16**|**A Functional Tensor Solver for Extremely Large-Scale Linear Systems**|Zhi-Long Han et.al.|[2612.26564](http://arxiv.org/abs/2612.26564)|null|
@@ -2940,5 +2947,5 @@
 |**2017-09-26**|**Statistical Parametric Speech Synthesis Incorporating Generative Adversarial Networks**|Yuki Saito et.al.|[1709.08041](http://arxiv.org/abs/1709.08041)|null|
 |**2016-08-19**|**DNN-based Speech Synthesis for Indian Languages from ASCII text**|Srikanth Ronanki et.al.|[1608.05374](http://arxiv.org/abs/1608.05374)|null|
 
-<p align=right>(<a href=#updated-on-20261220>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
 
