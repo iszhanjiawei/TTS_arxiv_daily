@@ -19,6 +19,7 @@
 |**2026-12-18**|**Towards End-to-End Conversational Multi-Talker Speech-to-Speech Translation**|Haoyuan Yang et.al.|[2612.30247](http://arxiv.org/abs/2612.30247)|null|
 |**2026-12-18**|**An incremental tensor train decomposition for online extended dynamic mode decomposition**|Tatsuya Kishimoto et.al.|[2612.30122](http://arxiv.org/abs/2612.30122)|null|
 |**2026-12-18**|**PromptDub: Multimodal Director Prompts for Expressive Dubbing Resynthesis**|Waris Quamer et.al.|[2612.29967](http://arxiv.org/abs/2612.29967)|null|
+|**2026-12-18**|**Minkowski cores in regular black holes: a geometric classification of convergence conditions**|Antonio Panassiti et.al.|[2612.31325](http://arxiv.org/abs/2612.31325)|null|
 |**2026-12-17**|**CARDIO: An Echocardiography Foundation Model through Decoupled Self-supervised Learning of Cardiac Structure and Motion**|Xiyuan Wei et.al.|[2612.29373](http://arxiv.org/abs/2612.29373)|null|
 |**2026-12-17**|**Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling**|Shihao Xu et.al.|[2612.28948](http://arxiv.org/abs/2612.28948)|null|
 |**2026-12-17**|**Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech**|Project Alicization Team et.al.|[2612.28911](http://arxiv.org/abs/2612.28911)|null|
