@@ -14,12 +14,29 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-21**|**Scattering for the defocusing energy-subcritical wave equation with an inverse-square potential in the critical space**|Haiming Du et.al.|[2612.35163](http://arxiv.org/abs/2612.35163)|null|
+|**2026-12-21**|**A Small-Language-Model Controller for Multi-Constraint Power Allocation in Cell-Free mMIMO**|Irched Chafaa et.al.|[2612.34924](http://arxiv.org/abs/2612.34924)|null|
+|**2026-12-21**|**Sketched Tensor-Train DGMRES for Singular Linear Systems**|Yaoyao Zhan et.al.|[2612.34703](http://arxiv.org/abs/2612.34703)|null|
+|**2026-12-21**|**Low-Latency Uzbek Speech Synthesis in the 2026 Latin Alphabet: VITS Trained on a Punctuation-Free, Pause-Segmented Corpus and Its Deployment for Telephony**|Ilyos Khujayarov et.al.|[2612.34401](http://arxiv.org/abs/2612.34401)|null|
+|**2026-12-21**|**SLS: Structured Local Supervision for Fine-Grained Speech-Text Alignment**|Heng-Jui Chang et.al.|[2612.34272](http://arxiv.org/abs/2612.34272)|null|
+|**2026-12-21**|**Small data scattering for the three-dimensional nonlinear Klein-Gordon equation with power $5/3<p\le 9/5$**|Hironobu Sasaki et.al.|[2612.33908](http://arxiv.org/abs/2612.33908)|null|
+|**2026-12-20**|**RAFT-Edit: Relative-Attribute Rectified Flow for Static Speaker Trait Editing**|Waris Quamer et.al.|[2612.33701](http://arxiv.org/abs/2612.33701)|null|
+|**2026-12-20**|**Exploring PEPS as a Classical Tensor-Network Approach to FFT-Based Homogenization: Opportunities and Limitations**|Sascha H. Hauck et.al.|[2612.33555](http://arxiv.org/abs/2612.33555)|null|
+|**2026-12-20**|**PATHOS-TTS: Path-Specific Causal Emotion Editing Through Instruction Planning and Native Acoustic Conditioning**|Zixun Sun et.al.|[2612.33294](http://arxiv.org/abs/2612.33294)|null|
+|**2026-12-20**|**Higher regularity of blow-up curves and cubic asymptotics of velocity levels for a damped wave equation**|Firas Kaabi et.al.|[2612.33270](http://arxiv.org/abs/2612.33270)|null|
+|**2026-12-20**|**Point-Source Control of Acoustic Waves with a Dispersive Inclusion: Reachability and Resonances**|Kaïs Ammari et.al.|[2612.33229](http://arxiv.org/abs/2612.33229)|null|
+|**2026-12-20**|**Expanding Language Models: An Alternative Path for Test-Time Scaling**|Siddhartha Datta et.al.|[2612.33003](http://arxiv.org/abs/2612.33003)|null|
+|**2026-12-19**|**Where Does Word Error Rate Improve? A Prompt-Level Audit of Mathematics Narration in Senegalese French**|Papa Séga Wade et.al.|[2612.32234](http://arxiv.org/abs/2612.32234)|null|
+|**2026-12-19**|**Control Confounding and Accuracy-Cost Trade-offs in Matrix Product State Simulation of Classically Trained IQP Generative Models**|Gerhard Hellstern et.al.|[2612.32103](http://arxiv.org/abs/2612.32103)|null|
 |**2026-12-18**|**Beyond Weight Reconstruction: Layer-Wise Compression Sensitivity in Large Language Models**|Jorge Martínez Martín et.al.|[2612.30995](http://arxiv.org/abs/2612.30995)|null|
 |**2026-12-18**|**Semantic Compass: Directional Self-Check Test-Time Scaling for Prompt-Faithful Image Generation**|Yu Zhang et.al.|[2612.30338](http://arxiv.org/abs/2612.30338)|null|
 |**2026-12-18**|**Towards End-to-End Conversational Multi-Talker Speech-to-Speech Translation**|Haoyuan Yang et.al.|[2612.30247](http://arxiv.org/abs/2612.30247)|null|
 |**2026-12-18**|**An incremental tensor train decomposition for online extended dynamic mode decomposition**|Tatsuya Kishimoto et.al.|[2612.30122](http://arxiv.org/abs/2612.30122)|null|
 |**2026-12-18**|**PromptDub: Multimodal Director Prompts for Expressive Dubbing Resynthesis**|Waris Quamer et.al.|[2612.29967](http://arxiv.org/abs/2612.29967)|null|
 |**2026-12-18**|**Minkowski cores in regular black holes: a geometric classification of convergence conditions**|Antonio Panassiti et.al.|[2612.31325](http://arxiv.org/abs/2612.31325)|null|
+|**2026-12-18**|**The Galactic Fossil Record of Neutron Star Mergers: Mapping $r$ -process Enrichment from Stars to Planetary Systems**|Krystal Ruiz-Rocha et.al.|[2612.31760](http://arxiv.org/abs/2612.31760)|null|
+|**2026-12-18**|**NusaStack: An Open Zero-PyTorch Sovereign Indonesian AI Suite and NusaBench 1.0 Zero-Leakage Benchmarks**|Ridlo Abelian et.al.|[2612.31735](http://arxiv.org/abs/2612.31735)|null|
+|**2026-12-18**|**Tip/tilt from Laser Guide Stars by Curvature Integration Based on a Multi-Layer Frozen-Flow Decomposition**|Ronald Holzlohner et.al.|[2612.31429](http://arxiv.org/abs/2612.31429)|null|
 |**2026-12-17**|**CARDIO: An Echocardiography Foundation Model through Decoupled Self-supervised Learning of Cardiac Structure and Motion**|Xiyuan Wei et.al.|[2612.29373](http://arxiv.org/abs/2612.29373)|null|
 |**2026-12-17**|**Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling**|Shihao Xu et.al.|[2612.28948](http://arxiv.org/abs/2612.28948)|null|
 |**2026-12-17**|**Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech**|Project Alicization Team et.al.|[2612.28911](http://arxiv.org/abs/2612.28911)|null|
