@@ -1,4 +1,4 @@
-## Updated on 2026.12.22
+## Updated on 2026.12.23
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,18 +14,28 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-22**|**HikmaProf: Design and Evaluation of an Integrated Generative AI Framework for Automated Multimodal Educational Content Generation**|Ahmed Sheikh et.al.|[2612.36904](http://arxiv.org/abs/2612.36904)|null|
+|**2026-12-22**|**RAPID: Relaxed Acceptance for KL-Bounded Speculative Decoding with Target-Trajectory Distillation in Text-to-Speech**|Seungbeom Kim et.al.|[2612.36890](http://arxiv.org/abs/2612.36890)|null|
+|**2026-12-22**|**FineCtrl-TTS: Fine-Grained Evaluation and Control for Customer-Service Speech Synthesis**|Yueyi Chen et.al.|[2612.36760](http://arxiv.org/abs/2612.36760)|null|
+|**2026-12-22**|**Right Tool for the Right Task: Detecting Emotive Deepfakes using Emotive Features**|Magdalena Gołębiowska et.al.|[2612.36670](http://arxiv.org/abs/2612.36670)|null|
+|**2026-12-22**|**CueDuet: Distilling What to Say and How to Speak for Paralinguistic-Aware Spoken Dialogue**|Yun Hong et.al.|[2612.36528](http://arxiv.org/abs/2612.36528)|null|
+|**2026-12-22**|**A Tensor-Train Tensor Neural Network (TT-TNN) Galerkin Method for High-Dimensional Elliptic PDEs**|Tong Wang et.al.|[2612.36491](http://arxiv.org/abs/2612.36491)|null|
+|**2026-12-22**|**Vision-Language-Action Models are Inherent Verifiers: Test-Time-Scaling via Likelihood-Based Visual Prompting**|Donghwan Kim et.al.|[2612.36153](http://arxiv.org/abs/2612.36153)|null|
 |**2026-12-21**|**Scattering for the defocusing energy-subcritical wave equation with an inverse-square potential in the critical space**|Haiming Du et.al.|[2612.35163](http://arxiv.org/abs/2612.35163)|null|
 |**2026-12-21**|**A Small-Language-Model Controller for Multi-Constraint Power Allocation in Cell-Free mMIMO**|Irched Chafaa et.al.|[2612.34924](http://arxiv.org/abs/2612.34924)|null|
 |**2026-12-21**|**Sketched Tensor-Train DGMRES for Singular Linear Systems**|Yaoyao Zhan et.al.|[2612.34703](http://arxiv.org/abs/2612.34703)|null|
 |**2026-12-21**|**Low-Latency Uzbek Speech Synthesis in the 2026 Latin Alphabet: VITS Trained on a Punctuation-Free, Pause-Segmented Corpus and Its Deployment for Telephony**|Ilyos Khujayarov et.al.|[2612.34401](http://arxiv.org/abs/2612.34401)|null|
 |**2026-12-21**|**SLS: Structured Local Supervision for Fine-Grained Speech-Text Alignment**|Heng-Jui Chang et.al.|[2612.34272](http://arxiv.org/abs/2612.34272)|null|
 |**2026-12-21**|**Small data scattering for the three-dimensional nonlinear Klein-Gordon equation with power $5/3<p\le 9/5$**|Hironobu Sasaki et.al.|[2612.33908](http://arxiv.org/abs/2612.33908)|null|
+|**2026-12-21**|**One Free Knob: Sampling Temperature as an Untested Axis in Speech Deepfake Detection**|Surya Subramani et.al.|[2612.35993](http://arxiv.org/abs/2612.35993)|null|
+|**2026-12-21**|**Conformal Collider Bounds for Interacting CFTs**|Cyuan-Han Chang et.al.|[2612.35609](http://arxiv.org/abs/2612.35609)|null|
 |**2026-12-20**|**RAFT-Edit: Relative-Attribute Rectified Flow for Static Speaker Trait Editing**|Waris Quamer et.al.|[2612.33701](http://arxiv.org/abs/2612.33701)|null|
 |**2026-12-20**|**Exploring PEPS as a Classical Tensor-Network Approach to FFT-Based Homogenization: Opportunities and Limitations**|Sascha H. Hauck et.al.|[2612.33555](http://arxiv.org/abs/2612.33555)|null|
 |**2026-12-20**|**PATHOS-TTS: Path-Specific Causal Emotion Editing Through Instruction Planning and Native Acoustic Conditioning**|Zixun Sun et.al.|[2612.33294](http://arxiv.org/abs/2612.33294)|null|
 |**2026-12-20**|**Higher regularity of blow-up curves and cubic asymptotics of velocity levels for a damped wave equation**|Firas Kaabi et.al.|[2612.33270](http://arxiv.org/abs/2612.33270)|null|
 |**2026-12-20**|**Point-Source Control of Acoustic Waves with a Dispersive Inclusion: Reachability and Resonances**|Kaïs Ammari et.al.|[2612.33229](http://arxiv.org/abs/2612.33229)|null|
 |**2026-12-20**|**Expanding Language Models: An Alternative Path for Test-Time Scaling**|Siddhartha Datta et.al.|[2612.33003](http://arxiv.org/abs/2612.33003)|null|
+|**2026-12-20**|**Curvature singularities and horizon obstruction in power-law k-essence**|Gabriel P. Ribeiro et.al.|[2612.36102](http://arxiv.org/abs/2612.36102)|null|
 |**2026-12-19**|**Where Does Word Error Rate Improve? A Prompt-Level Audit of Mathematics Narration in Senegalese French**|Papa Séga Wade et.al.|[2612.32234](http://arxiv.org/abs/2612.32234)|null|
 |**2026-12-19**|**Control Confounding and Accuracy-Cost Trade-offs in Matrix Product State Simulation of Classically Trained IQP Generative Models**|Gerhard Hellstern et.al.|[2612.32103](http://arxiv.org/abs/2612.32103)|null|
 |**2026-12-18**|**Beyond Weight Reconstruction: Layer-Wise Compression Sensitivity in Large Language Models**|Jorge Martínez Martín et.al.|[2612.30995](http://arxiv.org/abs/2612.30995)|null|
@@ -2965,5 +2975,5 @@
 |**2017-09-26**|**Statistical Parametric Speech Synthesis Incorporating Generative Adversarial Networks**|Yuki Saito et.al.|[1709.08041](http://arxiv.org/abs/1709.08041)|null|
 |**2016-08-19**|**DNN-based Speech Synthesis for Indian Languages from ASCII text**|Srikanth Ronanki et.al.|[1608.05374](http://arxiv.org/abs/1608.05374)|null|
 
-<p align=right>(<a href=#updated-on-20261222>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261223>back to top</a>)</p>
 
