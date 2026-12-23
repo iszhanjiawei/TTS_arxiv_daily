@@ -21,6 +21,9 @@
 |**2026-12-22**|**CueDuet: Distilling What to Say and How to Speak for Paralinguistic-Aware Spoken Dialogue**|Yun Hong et.al.|[2612.36528](http://arxiv.org/abs/2612.36528)|null|
 |**2026-12-22**|**A Tensor-Train Tensor Neural Network (TT-TNN) Galerkin Method for High-Dimensional Elliptic PDEs**|Tong Wang et.al.|[2612.36491](http://arxiv.org/abs/2612.36491)|null|
 |**2026-12-22**|**Vision-Language-Action Models are Inherent Verifiers: Test-Time-Scaling via Likelihood-Based Visual Prompting**|Donghwan Kim et.al.|[2612.36153](http://arxiv.org/abs/2612.36153)|null|
+|**2026-12-22**|**Bandera: A Cascaded Multimodal Full-Duplex System with Audio-Visual Turn-Taking**|Zeyuan Yang et.al.|[2612.37717](http://arxiv.org/abs/2612.37717)|null|
+|**2026-12-22**|**Bounds on 3+1 active-sterile neutrino oscillations in very low reheating scenarios**|Nicola Barbieri et.al.|[2612.37631](http://arxiv.org/abs/2612.37631)|null|
+|**2026-12-22**|**Coupled geometric quantum gravito-electromagnetic fluctuations in preinflation**|Alan Sebastián Morales et.al.|[2612.37376](http://arxiv.org/abs/2612.37376)|null|
 |**2026-12-21**|**Scattering for the defocusing energy-subcritical wave equation with an inverse-square potential in the critical space**|Haiming Du et.al.|[2612.35163](http://arxiv.org/abs/2612.35163)|null|
 |**2026-12-21**|**A Small-Language-Model Controller for Multi-Constraint Power Allocation in Cell-Free mMIMO**|Irched Chafaa et.al.|[2612.34924](http://arxiv.org/abs/2612.34924)|null|
 |**2026-12-21**|**Sketched Tensor-Train DGMRES for Singular Linear Systems**|Yaoyao Zhan et.al.|[2612.34703](http://arxiv.org/abs/2612.34703)|null|
