@@ -1,4 +1,4 @@
-## Updated on 2026.12.24
+## Updated on 2026.12.25
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,6 +14,8 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-24**|**On Meyer's Minimal Indices Question**|David J. Webb et.al.|[2612.40960](http://arxiv.org/abs/2612.40960)|null|
+|**2026-12-24**|**From Zero-Shot to Fine-Tuned: Speech-in-Noise Intelligibility Benefits Across Open-Source Voice-Cloning Systems**|Yang Chao et.al.|[2612.40385](http://arxiv.org/abs/2612.40385)|null|
 |**2026-12-23**|**Gaussian-process constraints on the metric of Sgr A* from its shadow to its stars**|Herzallah Alharazin et.al.|[2612.39122](http://arxiv.org/abs/2612.39122)|null|
 |**2026-12-23**|**Text-Only Self-Training for Arabic Dialect Speech Synthesis: Where an ASR Verifier Helps and Where It Cannot**|Zeyad Asayed et.al.|[2612.38800](http://arxiv.org/abs/2612.38800)|null|
 |**2026-12-23**|**Caesura 1.3: Adapting Conversational Text-to-Speech to Kazakh, Russian, and Code-Switched Speech**|Bagzhan Karl et.al.|[2612.38790](http://arxiv.org/abs/2612.38790)|null|
@@ -23,6 +25,9 @@
 |**2026-12-23**|**ExpCritic: A Human-Aligned Judge Model for Speech Expressiveness via Bidirectional Synthetic Preference Augmentation**|Runchuan Ye et.al.|[2612.38581](http://arxiv.org/abs/2612.38581)|null|
 |**2026-12-23**|**The VoicePrivacy 2026 Challenge: Advancing Privacy and Utility in Multilingual Voice Anonymization**|Xiaoxiao Miao et.al.|[2612.38528](http://arxiv.org/abs/2612.38528)|null|
 |**2026-12-23**|**Quantum Error Correction in Quiver Gauge Theories**|Mark Raugas et.al.|[2612.38381](http://arxiv.org/abs/2612.38381)|null|
+|**2026-12-23**|**SpeechReader: Text LLMs Understand, Edit, and Generate Speech without Ever Hearing It**|Yi-Jen Shih et.al.|[2612.39974](http://arxiv.org/abs/2612.39974)|null|
+|**2026-12-23**|**Quantized Tensor-Train Compressed Neural Operators for 3D Extended-Magnetohydrodynamics Simulation**|Kevin Acosta et.al.|[2612.39875](http://arxiv.org/abs/2612.39875)|null|
+|**2026-12-23**|**Three-Dimensional Bosonization Beyond the Planar Limit**|Yongwei Guo et.al.|[2612.39809](http://arxiv.org/abs/2612.39809)|null|
 |**2026-12-22**|**HikmaProf: Design and Evaluation of an Integrated Generative AI Framework for Automated Multimodal Educational Content Generation**|Ahmed Sheikh et.al.|[2612.36904](http://arxiv.org/abs/2612.36904)|null|
 |**2026-12-22**|**RAPID: Relaxed Acceptance for KL-Bounded Speculative Decoding with Target-Trajectory Distillation in Text-to-Speech**|Seungbeom Kim et.al.|[2612.36890](http://arxiv.org/abs/2612.36890)|null|
 |**2026-12-22**|**FineCtrl-TTS: Fine-Grained Evaluation and Control for Customer-Service Speech Synthesis**|Yueyi Chen et.al.|[2612.36760](http://arxiv.org/abs/2612.36760)|null|
@@ -2987,5 +2992,5 @@
 |**2017-09-26**|**Statistical Parametric Speech Synthesis Incorporating Generative Adversarial Networks**|Yuki Saito et.al.|[1709.08041](http://arxiv.org/abs/1709.08041)|null|
 |**2016-08-19**|**DNN-based Speech Synthesis for Indian Languages from ASCII text**|Srikanth Ronanki et.al.|[1608.05374](http://arxiv.org/abs/1608.05374)|null|
 
-<p align=right>(<a href=#updated-on-20261224>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
 
