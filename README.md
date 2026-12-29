@@ -1,4 +1,4 @@
-## Updated on 2026.12.28
+## Updated on 2026.12.29
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,8 +14,14 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-26**|**SpeechScript: Text-to-Speech as Program Generation**|Zhisheng Zheng et.al.|[2612.42632](http://arxiv.org/abs/2612.42632)|null|
+|**2026-12-26**|**LTX2.5-SVS: Toward Streaming Joint Singing and Video Generation**|Gaobin Yang et.al.|[2612.42539](http://arxiv.org/abs/2612.42539)|null|
+|**2026-12-26**|**Constraints on Scale-Dependent $A_{\rm{L}}(\ell)$ from Planck and ACT DR6: Phenomenological Exploration and Insights from Combined CMB and Lensing Probes**|Lu Chen et.al.|[2612.42475](http://arxiv.org/abs/2612.42475)|null|
+|**2026-12-25**|**LongSpeak: Mitigating Error Accumulation in Continuous Autoregressive Models for Long-Form TTS**|Yiqing Lu et.al.|[2612.42061](http://arxiv.org/abs/2612.42061)|null|
 |**2026-12-24**|**On Meyer's Minimal Indices Question**|David J. Webb et.al.|[2612.40960](http://arxiv.org/abs/2612.40960)|null|
 |**2026-12-24**|**From Zero-Shot to Fine-Tuned: Speech-in-Noise Intelligibility Benefits Across Open-Source Voice-Cloning Systems**|Yang Chao et.al.|[2612.40385](http://arxiv.org/abs/2612.40385)|null|
+|**2026-12-24**|**Stoop: A Full-Duplex Voice Assistant that Operates a Mac through an Existing Agent**|Huamin Chen et.al.|[2612.41485](http://arxiv.org/abs/2612.41485)|null|
+|**2026-12-24**|**Globally Optimal Mode Ordering for Tensor Trains via Subset Dynamic Programming**|Duc P. Truong et.al.|[2612.41468](http://arxiv.org/abs/2612.41468)|null|
 |**2026-12-23**|**Gaussian-process constraints on the metric of Sgr A* from its shadow to its stars**|Herzallah Alharazin et.al.|[2612.39122](http://arxiv.org/abs/2612.39122)|null|
 |**2026-12-23**|**Text-Only Self-Training for Arabic Dialect Speech Synthesis: Where an ASR Verifier Helps and Where It Cannot**|Zeyad Asayed et.al.|[2612.38800](http://arxiv.org/abs/2612.38800)|null|
 |**2026-12-23**|**Caesura 1.3: Adapting Conversational Text-to-Speech to Kazakh, Russian, and Code-Switched Speech**|Bagzhan Karl et.al.|[2612.38790](http://arxiv.org/abs/2612.38790)|null|
@@ -2992,5 +2998,5 @@
 |**2017-09-26**|**Statistical Parametric Speech Synthesis Incorporating Generative Adversarial Networks**|Yuki Saito et.al.|[1709.08041](http://arxiv.org/abs/1709.08041)|null|
 |**2016-08-19**|**DNN-based Speech Synthesis for Indian Languages from ASCII text**|Srikanth Ronanki et.al.|[1608.05374](http://arxiv.org/abs/1608.05374)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
