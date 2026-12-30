@@ -14,9 +14,13 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-29**|**LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex**|Haoxing Chen et.al.|[2612.44721](http://arxiv.org/abs/2612.44721)|null|
+|**2026-12-29**|**LegatoServe: Goodput-Optimized Serving for Real-Time Streaming Text-to-Speech**|Fei Fang et.al.|[2612.46294](http://arxiv.org/abs/2612.46294)|null|
+|**2026-12-29**|**Realtime-Venus-Omni-1.5: Faster Responses, Enhanced Streaming Understanding, and Native Tool Use in Full-Duplex Interaction**|Enzhi Zhou et.al.|[2612.45903](http://arxiv.org/abs/2612.45903)|null|
+|**2026-12-29**|**The missing vertices of Higher-Spin Gravity**|Jin Kozaki et.al.|[2612.45761](http://arxiv.org/abs/2612.45761)|null|
 |**2026-12-28**|**RillTTS: Compact Zero-Shot Text-to-Speech for Real-Time Streaming**|Xin Jin et.al.|[2612.38755](http://arxiv.org/abs/2612.38755)|null|
-|**2026-12-28**|**LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex**|Haoxing Chen et.al.|[2612.44721](http://arxiv.org/abs/2612.44721)|null|
 |**2026-12-28**|**AthenaTTS-Bench: Evaluation Framework for Complex Linguistic Challenges in Modern Greek**|Georgios Syllas et.al.|[2612.44674](http://arxiv.org/abs/2612.44674)|null|
+|**2026-12-28**|**Sharp characterizations of weak-type estimates and pointwise convergence for multilinear rough singular integral operators**|Xi Cen et.al.|[2612.45473](http://arxiv.org/abs/2612.45473)|null|
 |**2026-12-27**|**Dynamical low-rank methods for the Wigner equation II: Low-regularity potentials**|Sihong Shao et.al.|[2612.43840](http://arxiv.org/abs/2612.43840)|null|
 |**2026-12-27**|**PACT-TTS: Learning to Coordinate Parallel Decisions for One-Pass Speech Synthesis**|Wenxu Jia et.al.|[2612.43749](http://arxiv.org/abs/2612.43749)|null|
 |**2026-12-26**|**SpeechScript: Text-to-Speech as Program Generation**|Zhisheng Zheng et.al.|[2612.42632](http://arxiv.org/abs/2612.42632)|null|
