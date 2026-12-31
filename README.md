@@ -1,4 +1,4 @@
-## Updated on 2026.12.30
+## Updated on 2026.12.31
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,10 +14,15 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
-|**2026-12-29**|**LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex**|Haoxing Chen et.al.|[2612.44721](http://arxiv.org/abs/2612.44721)|null|
+|**2026-12-30**|**LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex**|Haoxing Chen et.al.|[2612.44721](http://arxiv.org/abs/2612.44721)|null|
+|**2026-12-30**|**Global representation theory: Structural phenomena of localizing ideals**|Miguel Barrero et.al.|[2612.48990](http://arxiv.org/abs/2612.48990)|null|
+|**2026-12-30**|**The critical curve of Nakao's problem in two space dimensions**|Duc An Phan et.al.|[2612.48294](http://arxiv.org/abs/2612.48294)|null|
+|**2026-12-30**|**Temperature-Dependent Conductivity and Activation Energies of Charged Domain Walls in Lithium Niobate Thin Films**|Rui Yang et.al.|[2612.47600](http://arxiv.org/abs/2612.47600)|null|
+|**2026-12-30**|**Stochastic wave equations with irregular coefficients: well-posedness and Smoluchowski-Kramers approximation with explicit rate**|Oleg Butkovsky et.al.|[2612.47512](http://arxiv.org/abs/2612.47512)|null|
 |**2026-12-29**|**LegatoServe: Goodput-Optimized Serving for Real-Time Streaming Text-to-Speech**|Fei Fang et.al.|[2612.46294](http://arxiv.org/abs/2612.46294)|null|
 |**2026-12-29**|**Realtime-Venus-Omni-1.5: Faster Responses, Enhanced Streaming Understanding, and Native Tool Use in Full-Duplex Interaction**|Enzhi Zhou et.al.|[2612.45903](http://arxiv.org/abs/2612.45903)|null|
 |**2026-12-29**|**The missing vertices of Higher-Spin Gravity**|Jin Kozaki et.al.|[2612.45761](http://arxiv.org/abs/2612.45761)|null|
+|**2026-12-29**|**Updated Facts Answer the Wrong Questions: Knowledge Editing Across Text and Speech**|Xiutian Zhao et.al.|[2612.47343](http://arxiv.org/abs/2612.47343)|null|
 |**2026-12-28**|**RillTTS: Compact Zero-Shot Text-to-Speech for Real-Time Streaming**|Xin Jin et.al.|[2612.38755](http://arxiv.org/abs/2612.38755)|null|
 |**2026-12-28**|**AthenaTTS-Bench: Evaluation Framework for Complex Linguistic Challenges in Modern Greek**|Georgios Syllas et.al.|[2612.44674](http://arxiv.org/abs/2612.44674)|null|
 |**2026-12-28**|**Sharp characterizations of weak-type estimates and pointwise convergence for multilinear rough singular integral operators**|Xi Cen et.al.|[2612.45473](http://arxiv.org/abs/2612.45473)|null|
@@ -3006,5 +3011,5 @@
 |**2017-09-26**|**Statistical Parametric Speech Synthesis Incorporating Generative Adversarial Networks**|Yuki Saito et.al.|[1709.08041](http://arxiv.org/abs/1709.08041)|null|
 |**2016-08-19**|**DNN-based Speech Synthesis for Indian Languages from ASCII text**|Srikanth Ronanki et.al.|[1608.05374](http://arxiv.org/abs/1608.05374)|null|
 
-<p align=right>(<a href=#updated-on-20261230>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
 
