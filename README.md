@@ -14,7 +14,12 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
-|**2026-12-30**|**LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex**|Haoxing Chen et.al.|[2612.44721](http://arxiv.org/abs/2612.44721)|null|
+|**2026-12-31**|**LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex**|Haoxing Chen et.al.|[2612.44721](http://arxiv.org/abs/2612.44721)|null|
+|**2026-12-31**|**Auxiliary-Field Discretization of Four-Dimensional $R^2$ Regge Gravity: Variational Response and Lorentzian Dynamics**|Zhifu Gao et.al.|[2612.51094](http://arxiv.org/abs/2612.51094)|null|
+|**2026-12-31**|**From $tt^*$ bundles to Frobenius manifolds via holomorphic limits**|Huijun Fan et.al.|[2612.50753](http://arxiv.org/abs/2612.50753)|null|
+|**2026-12-31**|**A sharp trilinear estimate with applications to a sixth-order Boussinesq equation**|Yuhao Xie et.al.|[2612.50750](http://arxiv.org/abs/2612.50750)|null|
+|**2026-12-31**|**Global dynamics near a standing wave for the generalized Boussinesq equation**|Xiaoguang Li et.al.|[2612.49895](http://arxiv.org/abs/2612.49895)|null|
+|**2026-12-31**|**SpaceNASim: Contact-Aware Penetration-Testing Simulation for Satellite-Ground Systems**|Tyler Cody et.al.|[2612.49646](http://arxiv.org/abs/2612.49646)|null|
 |**2026-12-30**|**Global representation theory: Structural phenomena of localizing ideals**|Miguel Barrero et.al.|[2612.48990](http://arxiv.org/abs/2612.48990)|null|
 |**2026-12-30**|**The critical curve of Nakao's problem in two space dimensions**|Duc An Phan et.al.|[2612.48294](http://arxiv.org/abs/2612.48294)|null|
 |**2026-12-30**|**Temperature-Dependent Conductivity and Activation Energies of Charged Domain Walls in Lithium Niobate Thin Films**|Rui Yang et.al.|[2612.47600](http://arxiv.org/abs/2612.47600)|null|
